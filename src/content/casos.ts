@@ -75,7 +75,7 @@ export const CASES: Case[] = [
     img: '/cases/impacto.webp',
     tag: 'MEDIO DIGITAL · NOTICIAS',
     name: 'Impacto Castex',
-    desc: 'Diario digital de Eduardo Castex, La Pampa: sitio público con radio en vivo y panel de redacción accesible, que recibe notas por API desde un motor de noticias con IA y genera placas y copys para redes generados con IA.',
+    desc: 'Diario digital de Eduardo Castex, La Pampa: sitio público con radio en vivo, panel de redacción accesible y placas y copys para redes generados con IA.',
     stat: 'En producción · impactocastex.com.ar',
     live: 'https://impactocastex.com.ar/',
     liveLabel: 'Abrir el diario',

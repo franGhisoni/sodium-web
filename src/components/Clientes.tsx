@@ -22,7 +22,6 @@ const LOGO_SIZE: Record<string, [number, number]> = {
   '/clients/fluxone.webp': [500, 90],
   '/clients/appterix.png': [759, 204],
   '/clients/concrete-charleston.svg': [320, 64],
-  '/clients/politica-del-sur.svg': [482, 95],
   '/clients/pellegrinet.svg': [300, 64],
 };
 
@@ -85,18 +84,6 @@ const CLIENTS: ClientItem[] = [
     logo: '/clients/concrete-charleston.svg',
     logoClass: 'client-logo--cc',
     link: 'https://concretecharleston.com',
-  },
-  {
-    id: 'politica-del-sur',
-    name: 'Política del Sur',
-    tag: 'MEDIO EDITORIAL · PIPELINE IA',
-    sector: 'Prensa & Noticias Digitales',
-    role: 'Motor de Procesamiento de Noticias',
-    desc: 'Implementación de un pipeline de noticias: scraping multicanal automatizado, scoring temático, deduplicación semántica con pgvector y panel de redacción asistida.',
-    highlight: '540 artículos / día procesados · 12 fuentes integradas',
-    logo: '/clients/politica-del-sur.svg',
-    logoClass: 'client-logo--pds',
-    link: 'https://politicadelsur.com',
   },
   {
     id: 'pellegrinet',

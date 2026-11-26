@@ -1146,14 +1146,6 @@
   filter: brightness(1.25) drop-shadow(0 0 12px rgba(220, 255, 0, 0.4));
 }
 
-.client-logo--pds {
-  transition: transform 300ms var(--ease-out), filter 300ms var(--ease-out);
-}
-.client-card:hover .client-logo--pds,
-.client-strip-item:hover .client-logo--pds {
-  filter: drop-shadow(0 0 10px rgba(240, 90, 40, 0.4));
-}
-
 .client-logo--cc {
   transition: transform 300ms var(--ease-out), filter 300ms var(--ease-out);
 }

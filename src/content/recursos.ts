@@ -240,7 +240,7 @@ export const BODIES: Record<string, Block[]> = {
     },
     { h2: 'Automatizar sin perder el control' },
     {
-      p: 'Una buena automatización es predecible. En el diario [Impacto Castex](/casos-de-exito/impacto-castex), por ejemplo, las notas llegan por API desde un motor de noticias con IA: si un envío se repite, no se duplica; si la imagen no tiene texto alternativo, la nota queda en borrador; y si una red social falla al compartir, la otra sale igual y se puede reintentar. El equipo puede revisar y editar antes de publicar.',
+      p: 'Una buena automatización es predecible. En el diario [Impacto Castex](/casos-de-exito/impacto-castex), por ejemplo, las notas publicadas se comparten en Facebook e Instagram con su placa y su copy: si se comparte dos veces, no se duplica el posteo; y si una red social falla, la otra sale igual y se puede reintentar. El equipo puede revisar y editar antes de publicar.',
     },
     { h2: 'Más ejemplos' },
     {

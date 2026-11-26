@@ -15,7 +15,7 @@ export default function Automatizacion() {
           items: [
             ['Integraciones por API', 'Los sistemas se pasan la información solos: CRM, ERP, sistemas de gestión, medios de pago y herramientas propias. Como el asistente de Pellegrinet Seguros, sincronizado con su sistema AdminSE.'],
             ['Atención y pedidos', 'Consultas, reservas y pedidos que entran por WhatsApp o la web y llegan cargados al sistema, como en [Zur Go](/casos-de-exito/zur-go) o [Eterna](/casos-de-exito/eterna).'],
-            ['Procesamiento de información', 'Ingesta, puntuación, clasificación y deduplicación de datos y contenido, como el motor de noticias que alimenta a [Impacto Castex](/casos-de-exito/impacto-castex).'],
+            ['Procesamiento de información', 'Ingesta, puntuación, clasificación y deduplicación de datos y contenido, con reglas claras y cada decisión a la vista.'],
             ['Reportes y tableros', 'Datos de varias fuentes consolidados en reportes que se actualizan solos, como el análisis de inversión publicitaria de [Flux Marketing](/casos-de-exito/flux-marketing).'],
             ['Publicación en canales', 'Contenido que sale a Facebook e Instagram con su placa y su copy, sin duplicar posteos.'],
             ['Gestión centralizada', 'Clientes, leads, pagos y membresías en un solo sistema con reportería propia, como en [Zellgo](/casos-de-exito/zellgo).'],
