@@ -26,9 +26,9 @@ export const ARTICLES: ArticleMeta[] = [
     slug: 'cuanto-cuesta-un-software-a-medida',
     title: '¿Cuánto cuesta desarrollar un software a medida?',
     description:
-      'De qué depende el costo de un software a medida: alcance, integraciones, usuarios, IA, infraestructura y mantenimiento. Cómo pedir un presupuesto comparable.',
+      'Cuánto cuesta un software a medida: desde USD 250 una web simple hasta USD 25.000–30.000 un sistema grande. De qué depende y cómo pedir presupuesto.',
     summary:
-      'No hay un precio de lista: depende del alcance, las integraciones y lo que pasa después del lanzamiento. Qué mirar para estimarlo.',
+      'Desde USD 250 una web simple hasta USD 25.000–30.000 un sistema grande. Es modular: qué mueve el costo y cómo estimarlo.',
     published: '2026-11-11',
   },
   {

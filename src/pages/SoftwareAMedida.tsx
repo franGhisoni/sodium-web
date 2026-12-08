@@ -26,7 +26,7 @@ export default function SoftwareAMedida() {
         {
           h2: 'Cuánto cuesta y cuánto tarda',
           paragraphs: [
-            'El costo depende del alcance, los usuarios y roles, las integraciones, la migración de datos, la IA y el mantenimiento. Lo explicamos en detalle en [cuánto cuesta desarrollar un software a medida](/recursos/cuanto-cuesta-un-software-a-medida). Para cotizar empezamos por un brief de 30 minutos y en 48 horas enviamos un primer diagnóstico con el alcance.',
+            'Todo lo que hacemos es modular: se puede empezar con muy poco y sumar módulos a medida que el negocio lo necesita. Como referencia, una web simple arranca desde USD 250 y un sistema grande, con muchos módulos e integraciones, puede rondar los USD 25.000 a 30.000. Entre esos dos extremos, el costo depende del alcance, los usuarios y roles, las integraciones, la migración de datos, la IA y el mantenimiento. Lo explicamos en detalle en [cuánto cuesta desarrollar un software a medida](/recursos/cuanto-cuesta-un-software-a-medida). Para cotizar empezamos por un brief de 30 minutos y en 48 horas enviamos un primer diagnóstico con el alcance.',
             'En plazos, el diagnóstico lleva 48 horas, la priorización una semana, el rediseño del flujo de una a dos semanas y la implementación de un sistema integrado entre 4 y 10 semanas. El detalle está en [cuánto tarda desarrollar un software](/recursos/cuanto-tarda-desarrollar-un-software).',
           ],
         },

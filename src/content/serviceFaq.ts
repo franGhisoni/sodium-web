@@ -13,7 +13,7 @@ export interface QA {
 const COTIZAR: QA = {
   question: '¿Cómo se cotiza el proyecto?',
   answer:
-    'Empezamos por un brief de 30 minutos para entender el problema y en 48 horas te enviamos un primer diagnóstico con el alcance propuesto. El costo depende del alcance, las integraciones, la migración de datos y lo que tiene que pasar después del lanzamiento; lo explicamos en la guía sobre cuánto cuesta un software a medida.',
+    'Empezamos por un brief de 30 minutos para entender el problema y en 48 horas te enviamos un primer diagnóstico con el alcance propuesto. Trabajamos de forma modular, así que se puede empezar con muy poco y sumar módulos después: una web simple arranca desde USD 250 y un sistema grande, con muchos módulos e integraciones, puede rondar los USD 25.000 a 30.000. El número exacto depende del alcance, las integraciones y la migración de datos; lo explicamos en la guía sobre cuánto cuesta un software a medida.',
 };
 
 const CODIGO: QA = {

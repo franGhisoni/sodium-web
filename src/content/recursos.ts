@@ -60,6 +60,10 @@ export const BODIES: Record<string, Block[]> = {
     {
       p: 'No existe un precio de lista para un software a medida, y desconfiá de quien te dé uno sin haber entendido tu proyecto. El costo sale del alcance: cuántas cosas tiene que hacer el sistema, con qué otros sistemas se conecta y qué tiene que pasar después del lanzamiento. Lo útil es saber qué mueve ese número para poder decidir con criterio.',
     },
+    { h2: 'Rangos de referencia en Sodium' },
+    {
+      p: 'Trabajamos de forma modular, así que no hace falta construir todo de una vez: se puede empezar con muy poco y sumar módulos cuando el negocio lo pide. Como referencia, una web simple arranca desde USD 250, y un sistema grande, con muchos módulos, integraciones y migración de datos, puede rondar los USD 25.000 a 30.000. La mayoría de los proyectos cae entre esos dos extremos, según lo que se explica abajo.',
+    },
     { h2: 'De qué depende el costo' },
     {
       ul: [
