@@ -254,4 +254,97 @@ export const BODIES: Record<string, Block[]> = {
       p: 'Si querés saber qué se puede automatizar en tu operación, mirá nuestro servicio de [automatización de procesos empresariales](/automatizacion) o leé [cómo implementar IA en una empresa](/recursos/como-implementar-ia-en-una-empresa).',
     },
   ],
+
+  'como-elegir-una-software-factory': [
+    {
+      p: 'Elegir una software factory es elegir al equipo que va a construir una parte central de tu operación. Los rankings y los directorios sirven para armar una lista corta, pero la decisión se toma con otras preguntas: qué tienen en producción, cómo trabajan, de quién es el código y qué pasa cuando el sistema ya está funcionando. Esta guía resume qué mirar, sin importar con quién termines trabajando.',
+    },
+    { h2: '1. Proyectos en producción que se puedan ver' },
+    {
+      p: 'Una presentación prolija no dice mucho. Lo que vale es ver sistemas que hoy usan personas reales: un sitio en línea, un panel con capturas reales, un caso explicado con el problema, la solución y el resultado. Pedí ejemplos parecidos a tu proyecto, en tu rubro o con integraciones similares, y preguntá qué rol tuvo el equipo en cada uno.',
+    },
+    { h2: '2. De quién es el código' },
+    {
+      p: 'Lo razonable es que el código quede en repositorios de tu empresa, documentado, y que puedas cambiar de proveedor o sumar tu propio equipo sin empezar de cero. Preguntá también quién es dueño de las cuentas de infraestructura, los dominios y los accesos a los servicios que usa el sistema.',
+    },
+    { h2: '3. Cómo trabajan día a día' },
+    {
+      ul: [
+        '¿Cada cuánto vas a ver avances funcionando, y no solo informes? Las demos semanales permiten corregir el rumbo a tiempo.',
+        '¿Cómo se documentan las decisiones técnicas y de producto?',
+        '¿Quién es tu interlocutor y quién escribe el código?',
+        '¿Pueden trabajar como equipo completo y también integrados con tu equipo de producto, diseño o tecnología?',
+      ],
+    },
+    { h2: '4. Cómo estiman costos y plazos' },
+    {
+      p: 'Desconfiá de un precio cerrado antes de que hayan entendido el problema. Un buen proveedor empieza por un diagnóstico, separa lo indispensable para una primera versión de lo que puede esperar y explica qué mueve el costo: alcance, integraciones, migración de datos, IA e infraestructura. Lo detallamos en [cuánto cuesta desarrollar un software a medida](/recursos/cuanto-cuesta-un-software-a-medida) y en [cuánto tarda desarrollar un software](/recursos/cuanto-tarda-desarrollar-un-software).',
+    },
+    { h2: '5. Qué hacen con la inteligencia artificial' },
+    {
+      p: 'Hoy casi todas las software factories dicen trabajar con IA. La diferencia está en si la usan en sistemas que están en producción, conectada a datos reales y con reglas claras sobre qué decide la IA y qué decide una persona. Pedí un ejemplo concreto: un agente que atiende clientes, un asistente que prepara trabajo, un análisis sobre datos del negocio.',
+    },
+    { h2: '6. Qué pasa después del lanzamiento' },
+    {
+      p: 'El software sigue cambiando cuando ya está en uso. Preguntá quién monitorea el sistema, quién corrige lo que aparezca en producción, cómo se piden mejoras y qué pasa si querés seguir solo.',
+    },
+    { h2: 'Una lista corta para la primera reunión' },
+    {
+      ol: [
+        '¿Qué proyectos parecidos tienen en producción y cómo los puedo ver?',
+        '¿Dónde queda el código y quién tiene los accesos?',
+        '¿Cada cuánto voy a ver avances funcionando?',
+        '¿Cómo llegan a la estimación de costo y plazo?',
+        '¿Qué hacen después del lanzamiento?',
+      ],
+    },
+    { h2: 'Cómo respondemos esas preguntas en Sodium' },
+    {
+      p: 'Sodium es una [software factory de Buenos Aires](/software-factory). Nuestros proyectos en producción están en [casos de éxito](/casos-de-exito), con capturas reales. El código queda en tus repositorios, hacemos demos semanales, documentamos las decisiones y, después del lanzamiento, hacemos el acompañamiento inicial y podés seguir con nosotros o quedarte con la operación. Para empezar, un brief de 30 minutos y un primer diagnóstico en 48 horas.',
+    },
+  ],
+
+  'como-reemplazar-excel-por-un-sistema': [
+    {
+      p: 'Excel es una gran herramienta para empezar: es flexible, todos lo conocen y no requiere instalar nada. El problema aparece cuando la operación crece y las planillas pasan a ser el sistema de gestión de la empresa. Esta guía explica cómo darte cuenta de que llegó el momento de cambiar y cómo hacer el paso sin perder datos ni frenar el trabajo.',
+    },
+    { h2: 'Señales de que Excel ya no alcanza' },
+    {
+      ul: [
+        'Hay varias versiones del mismo archivo y nadie sabe cuál es la correcta.',
+        'Los datos se cargan dos veces: en la planilla y en otro sistema, o en varias planillas.',
+        'Armar un reporte lleva horas y depende de una sola persona.',
+        'No hay permisos: todos ven y pueden cambiar todo, y no queda registro de quién cambió qué.',
+        'La información vive repartida entre planillas, mails y mensajes de WhatsApp.',
+        'La empresa sumó sucursales, negocios o personas y las planillas no escalan.',
+      ],
+    },
+    { h2: 'Sistema enlatado o sistema a medida' },
+    {
+      p: 'Si tu operación se parece a la de muchas empresas, un sistema estándar puede resolverla rápido. Si tiene reglas propias, varios negocios sobre una misma base o integraciones específicas, conviene un [sistema de gestión a medida](/sistemas-de-gestion-a-medida). También existe un camino intermedio: usar un producto estándar para lo común e integrar o desarrollar solo lo que falta. Lo comparamos en [software a medida vs. software estándar](/recursos/software-a-medida-vs-software-estandar).',
+    },
+    { h2: 'Cómo pasar de Excel a un sistema, paso a paso' },
+    {
+      ol: [
+        'Relevá cómo se usan hoy las planillas: quién carga qué, quién lo consulta y qué reportes salen de ahí.',
+        'Definí qué datos y reglas pasan al sistema, y cuáles quedan afuera.',
+        'Priorizá: empezá por el proceso que más tiempo consume o donde más errores hay.',
+        'Limpiá y validá los datos antes de migrarlos, para no trasladar errores al sistema nuevo.',
+        'Migrá y verificá que no se pierda nada, comparando totales y casos puntuales.',
+        'Acompañá al equipo en las primeras semanas y ajustá lo que haga falta en uso real.',
+      ],
+    },
+    { h2: 'Qué se gana' },
+    {
+      p: 'Una sola fuente de datos, al día y con permisos; reportes que salen solos; registro de quién hizo qué; y la posibilidad de conectar el sistema con lo que ya usás, como la facturación electrónica de ARCA, Mercado Pago o WhatsApp.',
+    },
+    { h2: 'Ejemplos en producción' },
+    {
+      p: '[Zellgo](/casos-de-exito/zellgo) es un ERP/CRM a medida para una administradora financiera, con clientes, leads, pagos, membresías y reportería propia. [Sodium Retail](/casos-de-exito/sodium-retail) maneja varios negocios en una sola plataforma, cada uno con su caja, stock, usuarios y facturación electrónica. En [Instituto Ghisoni](/casos-de-exito/instituto-ghisoni) migramos el sistema anterior a un sistema clínico nuevo.',
+    },
+    { h2: 'Cómo lo hacemos en Sodium' },
+    {
+      p: 'Empezamos por un brief de 30 minutos y en 48 horas enviamos un primer diagnóstico con el alcance. La implementación de un sistema integrado a varios flujos suele llevar entre 4 y 10 semanas, con demos semanales y el código en tus repositorios.',
+    },
+  ],
 };

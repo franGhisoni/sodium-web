@@ -33,9 +33,9 @@ export interface Route {
 const SERVICES: Route[] = [
   {
     path: '/software-factory',
-    title: 'Software Factory Argentina | Sodium',
+    title: 'Software Factory en Buenos Aires, Argentina | Sodium',
     description:
-      'Sodium es una software factory argentina con base en Buenos Aires: desarrollamos software a medida e integramos inteligencia artificial y automatización en empresas.',
+      'Software factory de Buenos Aires: desarrollamos software a medida, sistemas de gestión y agentes de IA para empresas de Argentina. Brief de 30 minutos.',
     kind: 'service',
     serviceName: 'Software factory',
     crumbs: [{ name: 'Software factory', path: '/software-factory' }],
@@ -43,29 +43,49 @@ const SERVICES: Route[] = [
   },
   {
     path: '/software-a-medida',
-    title: 'Desarrollo de Software a Medida | Sodium',
+    title: 'Desarrollo de Software a Medida en Argentina | Sodium',
     description:
-      'Desarrollo de software a medida para empresas: sistemas de gestión, plataformas, aplicaciones e integraciones construidas sobre tu operación, con mantenimiento y evolución.',
+      'Desarrollo de software a medida para empresas en Argentina: sistemas de gestión, plataformas web, aplicaciones e integraciones. Código tuyo y demos semanales.',
     kind: 'service',
     serviceName: 'Desarrollo de software a medida',
     crumbs: [{ name: 'Software a medida', path: '/software-a-medida' }],
     load: () => import('./pages/SoftwareAMedida'),
   },
   {
+    path: '/sistemas-de-gestion-a-medida',
+    title: 'Sistemas de Gestión a Medida para Empresas | Sodium',
+    description:
+      'Desarrollo de sistemas de gestión a medida: ERP y CRM con stock, caja, facturación electrónica ARCA, agenda, roles y reportes. Software factory de Buenos Aires.',
+    kind: 'service',
+    serviceName: 'Desarrollo de sistemas de gestión a medida',
+    crumbs: [{ name: 'Sistemas de gestión a medida', path: '/sistemas-de-gestion-a-medida' }],
+    load: () => import('./pages/SistemasDeGestion'),
+  },
+  {
     path: '/desarrollo-ia',
     title: 'Desarrollo de Inteligencia Artificial para Empresas | Sodium',
     description:
-      'IA aplicada a la operación de tu empresa: agentes, asistentes, IA generativa y procesamiento de información integrados con tus sistemas, con control humano.',
+      'Soluciones y sistemas inteligentes para empresas en Argentina: agentes, asistentes, RAG e IA generativa integrados a tus sistemas, con control humano.',
     kind: 'service',
     serviceName: 'Desarrollo de inteligencia artificial para empresas',
     crumbs: [{ name: 'Desarrollo de IA', path: '/desarrollo-ia' }],
     load: () => import('./pages/DesarrolloIA'),
   },
   {
+    path: '/agentes-ia',
+    title: 'Desarrollo de Agentes de IA y Chatbots para Empresas | Sodium',
+    description:
+      'Agentes de IA y chatbots para WhatsApp, Instagram y web: califican leads, reservan, cotizan y cobran con Mercado Pago. Integrados a tu CRM, con control humano.',
+    kind: 'service',
+    serviceName: 'Desarrollo de agentes de IA y chatbots',
+    crumbs: [{ name: 'Agentes de IA', path: '/agentes-ia' }],
+    load: () => import('./pages/AgentesIA'),
+  },
+  {
     path: '/automatizacion',
     title: 'Automatización de Procesos Empresariales | Sodium',
     description:
-      'Automatización de procesos con workflows, integraciones por API e inteligencia artificial: menos tareas manuales y datos al día, con trazabilidad y control del equipo.',
+      'Automatización de procesos empresariales y administrativos con integraciones por API e IA: menos cargas manuales, datos al día y trazabilidad.',
     kind: 'service',
     serviceName: 'Automatización de procesos empresariales',
     crumbs: [{ name: 'Automatización', path: '/automatizacion' }],
@@ -73,9 +93,26 @@ const SERVICES: Route[] = [
   },
 ];
 
+/** What each case is, in the words people search with (used in the title). */
+const CASE_TOPIC: Record<string, string> = {
+  peitho: 'agente de IA para leads por WhatsApp',
+  'peitho-estates': 'CRM inmobiliario con agente de IA',
+  'sodium-retail': 'sistema de gestión con facturación ARCA',
+  'impacto-castex': 'diario digital con IA',
+  'flux-marketing': 'dashboard de inversión publicitaria con IA',
+  rosaura: 'sitio con reservas para Escorihuela Gascón',
+  eterna: 'reservas con chat de IA y seña',
+  metron: 'plataforma de finanzas personales',
+  zellgo: 'ERP y CRM a medida',
+  'zur-go': 'pedidos de remis por WhatsApp con IA',
+  house24: 'sistema de asistencia domiciliaria',
+  'instituto-ghisoni': 'sistema de gestión clínica',
+  'lakshmi-intencionate': 'reservas 3D con agente de IA',
+};
+
 const CASE_ROUTES: Route[] = CASES.map((c) => ({
   path: `/casos-de-exito/${c.slug}`,
-  title: `${c.name}: caso de éxito | Sodium`,
+  title: CASE_TOPIC[c.slug] ? `${c.name}: ${CASE_TOPIC[c.slug]} | Sodium` : `${c.name}: caso de éxito | Sodium`,
   description: c.desc.length > 158 ? `${c.desc.slice(0, c.desc.lastIndexOf(' ', 155))}…` : c.desc,
   kind: 'case',
   crumbs: [
@@ -102,9 +139,9 @@ const ARTICLE_ROUTES: Route[] = ARTICLES.map((a) => ({
 export const ROUTES: Route[] = [
   {
     path: '/',
-    title: 'Sodium Software — Software factory: software a medida e IA',
+    title: 'Software Factory en Argentina: software a medida e IA | Sodium',
     description:
-      'Sodium Software es una software factory de Buenos Aires: desarrollamos software a medida para empresas e integramos IA y automatización en sus procesos.',
+      'Sodium Software es una software factory argentina: desarrollamos software a medida, sistemas de gestión y agentes de IA para empresas. Base en Buenos Aires.',
     kind: 'home',
     load: () => import('./pages/Home'),
   },
@@ -139,7 +176,7 @@ export const ROUTES: Route[] = [
   },
   {
     path: '/recursos',
-    title: 'Recursos: guías sobre software a medida, IA y automatización | Sodium',
+    title: 'Guías sobre software a medida, IA y automatización | Sodium',
     description:
       'Guías de Sodium para decidir y planificar: qué es una software factory, costos y plazos de un software a medida, cómo implementar IA y automatizar procesos.',
     kind: 'resources',

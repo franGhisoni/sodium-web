@@ -14,7 +14,9 @@ export function Footer() {
               <p className="footer-col-title">Servicios</p>
               <a href="/software-factory">Software factory</a>
               <a href="/software-a-medida">Software a medida</a>
+              <a href="/sistemas-de-gestion-a-medida">Sistemas de gestión</a>
               <a href="/desarrollo-ia">Desarrollo de IA</a>
+              <a href="/agentes-ia">Agentes de IA</a>
               <a href="/automatizacion">Automatización</a>
             </div>
             <div>

@@ -1,4 +1,5 @@
 import { QUESTIONS } from './content/faq';
+import { SERVICE_FAQ } from './content/serviceFaq';
 import { articleBySlug } from './content/recursosMeta';
 import { ROUTES, type Route } from './routes';
 
@@ -164,13 +165,14 @@ export function structuredData(route: Route): object {
     }
   }
 
-  if (route.kind === 'home') {
+  const faq = route.kind === 'home' ? QUESTIONS : SERVICE_FAQ[route.path];
+  if (faq) {
     graph.push({
       '@type': 'FAQPage',
       '@id': `${url}#faq`,
       isPartOf: { '@id': pageId },
       inLanguage: 'es-AR',
-      mainEntity: QUESTIONS.map((q) => ({
+      mainEntity: faq.map((q) => ({
         '@type': 'Question',
         name: q.question,
         acceptedAnswer: { '@type': 'Answer', text: q.answer },

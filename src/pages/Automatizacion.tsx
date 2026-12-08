@@ -34,6 +34,7 @@ export default function Automatizacion() {
           ],
         },
       ]}
+      faqTitle={<>Automatización: <em>preguntas frecuentes.</em></>}
       casesTitle={<>Procesos automatizados <em>en producción.</em></>}
       cases={CASES.filter((c) => c.services.includes('automatizacion'))}
       articles={['como-automatizar-procesos-empresariales', 'como-implementar-ia-en-una-empresa', 'software-a-medida-vs-software-estandar']}

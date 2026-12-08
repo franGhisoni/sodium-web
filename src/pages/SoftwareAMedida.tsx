@@ -6,14 +6,37 @@ export default function SoftwareAMedida() {
     <ServicePage
       path="/software-a-medida"
       kicker="DESARROLLO DE SOFTWARE A MEDIDA"
-      title={<>Desarrollo de software a medida <em>para empresas.</em></>}
+      title={<>Desarrollo de software a medida <em>para empresas en Argentina.</em></>}
       sub="Construimos sistemas que se adaptan a cómo trabaja tu empresa, y no al revés: gestión, plataformas, aplicaciones e integraciones, con mantenimiento y evolución después del lanzamiento."
+      prose={[
+        {
+          h2: 'Qué es el desarrollo de software a medida',
+          paragraphs: [
+            'Desarrollar software a medida es construir un sistema pensado para la operación de una empresa en particular: sus flujos, sus roles, sus reglas y los sistemas con los que tiene que convivir. En lugar de adaptar la empresa a un producto estándar, el software se adapta a cómo trabaja tu equipo.',
+            'Sodium es una [software factory](/software-factory) de Buenos Aires que desarrolla software a medida para empresas de Argentina: [sistemas de gestión, ERP y CRM](/sistemas-de-gestion-a-medida), plataformas web, aplicaciones, paneles internos e integraciones, y les suma [inteligencia artificial](/desarrollo-ia) y [automatización](/automatizacion) donde aportan. Trabajamos como equipo completo o integrados al tuyo, con demos semanales y el código en tus repositorios.',
+          ],
+        },
+        {
+          h2: 'Cuándo conviene un software a medida',
+          paragraphs: [
+            'Conviene cuando un proceso clave depende de planillas, cargas manuales o sistemas que no se hablan entre sí; cuando el software estándar resuelve una parte pero no lo que hace distinta a tu operación; o cuando necesitás integrar varios sistemas, sumar IA a un flujo real o manejar varios negocios sobre una misma base.',
+            'Si lo que necesitás ya lo resuelve bien un producto del mercado, te lo vamos a decir. Muchas veces la mejor opción es combinar: mantener lo que funciona, integrarlo y desarrollar solo lo que falta.',
+          ],
+        },
+        {
+          h2: 'Cuánto cuesta y cuánto tarda',
+          paragraphs: [
+            'El costo depende del alcance, los usuarios y roles, las integraciones, la migración de datos, la IA y el mantenimiento. Lo explicamos en detalle en [cuánto cuesta desarrollar un software a medida](/recursos/cuanto-cuesta-un-software-a-medida). Para cotizar empezamos por un brief de 30 minutos y en 48 horas enviamos un primer diagnóstico con el alcance.',
+            'En plazos, el diagnóstico lleva 48 horas, la priorización una semana, el rediseño del flujo de una a dos semanas y la implementación de un sistema integrado entre 4 y 10 semanas. El detalle está en [cuánto tarda desarrollar un software](/recursos/cuanto-tarda-desarrollar-un-software).',
+          ],
+        },
+      ]}
       blocks={[
         {
           kicker: 'QUÉ DESARROLLAMOS',
           title: <>Software pensado para <em>tu operación.</em></>,
           items: [
-            ['Sistemas de gestión', 'ERP y CRM a medida: clientes, pagos, stock, facturación electrónica con ARCA y reportes propios, como [Zellgo](/casos-de-exito/zellgo) o [Sodium Retail](/casos-de-exito/sodium-retail).'],
+            ['Sistemas de gestión', 'ERP y CRM a medida: clientes, pagos, stock, facturación electrónica con ARCA y reportes propios, como [Zellgo](/casos-de-exito/zellgo) o [Sodium Retail](/casos-de-exito/sodium-retail).', '/sistemas-de-gestion-a-medida'],
             ['Plataformas sectoriales', 'Sistemas para la rutina de cada equipo: clínicos como [Instituto Ghisoni](/casos-de-exito/instituto-ghisoni), de salud domiciliaria como [House24](/casos-de-exito/house24) o de movilidad como [Zur Go](/casos-de-exito/zur-go).'],
             ['Sitios y experiencias web', 'Sitios con diseño editorial, reservas integradas y experiencias 3D con WebGL y Three.js, como [Rosaura](/casos-de-exito/rosaura) o [Lakshmi · Intencionate](/casos-de-exito/lakshmi-intencionate).'],
             ['Paneles y dashboards', 'Paneles internos por roles, métricas y reportes que se leen, como el dashboard de [Flux Marketing](/casos-de-exito/flux-marketing).'],
@@ -34,9 +57,10 @@ export default function SoftwareAMedida() {
         },
       ]}
       showProcess
+      faqTitle={<>Software a medida: <em>preguntas frecuentes.</em></>}
       casesTitle={<>Software a medida <em>en producción.</em></>}
       cases={CASES.filter((c) => c.services.includes('software-a-medida'))}
-      articles={['cuanto-cuesta-un-software-a-medida', 'cuanto-tarda-desarrollar-un-software', 'software-a-medida-vs-software-estandar']}
+      articles={['cuanto-cuesta-un-software-a-medida', 'como-reemplazar-excel-por-un-sistema', 'como-elegir-una-software-factory']}
     />
   );
 }
