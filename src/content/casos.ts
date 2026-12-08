@@ -1,7 +1,12 @@
 import { DETALLE_ETERNA, DETALLE_FLUX, DETALLE_INSTITUTO, DETALLE_LAKSHMI, DETALLE_METRON, DETALLE_ZELLGO, DETALLE_ZURGO } from './casosDetalle';
 
 /** Service pages a case is linked to (and links back from). */
-export type ServiceSlug = 'software-a-medida' | 'desarrollo-ia' | 'automatizacion';
+export type ServiceSlug =
+  | 'software-a-medida'
+  | 'sistemas-de-gestion-a-medida'
+  | 'desarrollo-ia'
+  | 'agentes-ia'
+  | 'automatizacion';
 
 export interface DetailSection {
   title: string;
@@ -38,7 +43,7 @@ export const CASES: Case[] = [
   {
     id: 'peitho',
     slug: 'peitho',
-    services: ['desarrollo-ia', 'automatizacion'],
+    services: ['desarrollo-ia', 'automatizacion', 'agentes-ia'],
     img: '/cases/peitho.webp',
     tag: 'AGENTE IA · COMERCIAL',
     name: 'Peitho',
@@ -49,7 +54,7 @@ export const CASES: Case[] = [
   {
     id: 'peitho-estates',
     slug: 'peitho-estates',
-    services: ['desarrollo-ia', 'software-a-medida'],
+    services: ['desarrollo-ia', 'software-a-medida', 'agentes-ia', 'sistemas-de-gestion-a-medida'],
     img: '/cases/peitho-estates.webp',
     tag: 'AGENTE IA · REAL ESTATE',
     name: 'Peitho · Real Estate',
@@ -60,7 +65,7 @@ export const CASES: Case[] = [
   {
     id: 'sodium-retail',
     slug: 'sodium-retail',
-    services: ['software-a-medida'],
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida'],
     img: '/cases/retail.webp',
     tag: 'GESTIÓN · RETAIL',
     name: 'Sodium Retail',
@@ -106,7 +111,7 @@ export const CASES: Case[] = [
   {
     id: 'eterna',
     slug: 'eterna',
-    services: ['desarrollo-ia', 'software-a-medida'],
+    services: ['desarrollo-ia', 'software-a-medida', 'agentes-ia'],
     tag: 'AGENTE IA · ESTÉTICA',
     name: 'Eterna',
     desc: 'Sitio y reservas para un centro de depilación láser y estética médica en Lomas de Zamora: chat con IA, seña por Mercado Pago o transferencia y panel interno.',
@@ -127,7 +132,7 @@ export const CASES: Case[] = [
   {
     id: 'zellgo',
     slug: 'zellgo',
-    services: ['software-a-medida', 'automatizacion'],
+    services: ['software-a-medida', 'automatizacion', 'sistemas-de-gestion-a-medida'],
     tag: 'ERP/CRM · INVERSIONES',
     name: 'Zellgo',
     desc: 'ERP/CRM para administradora financiera. Clientes, leads, pagos, membresías, reportería custom.',
@@ -137,7 +142,7 @@ export const CASES: Case[] = [
   {
     id: 'zurgo',
     slug: 'zur-go',
-    services: ['desarrollo-ia', 'software-a-medida'],
+    services: ['desarrollo-ia', 'software-a-medida', 'agentes-ia'],
     img: '/cases/zurgo.webp',
     live: 'https://demo-production-9fef.up.railway.app/',
     tag: 'AGENTE IA · MOVILIDAD',
@@ -149,7 +154,7 @@ export const CASES: Case[] = [
   {
     id: 'house24',
     slug: 'house24',
-    services: ['software-a-medida'],
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida'],
     img: '/cases/house24.webp',
     live: 'https://house24-demo-production.up.railway.app/',
     tag: 'GESTIÓN · SALUD DOMICILIARIA',
@@ -160,7 +165,7 @@ export const CASES: Case[] = [
   {
     id: 'instituto-ghisoni',
     slug: 'instituto-ghisoni',
-    services: ['software-a-medida'],
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida'],
     img: '/cases/instituto.webp',
     tag: 'SISTEMA CLÍNICO · SALUD',
     name: 'Instituto Ghisoni',
@@ -171,7 +176,7 @@ export const CASES: Case[] = [
   {
     id: 'lakshmi',
     slug: 'lakshmi-intencionate',
-    services: ['software-a-medida', 'desarrollo-ia'],
+    services: ['software-a-medida', 'desarrollo-ia', 'agentes-ia'],
     img: '/cases/lakshmi.webp',
     tag: 'ECOSISTEMA · EXPERIENCIA 3D · AGENTE IA',
     name: 'Lakshmi · Intencionate',
