@@ -64,6 +64,17 @@ export const BODIES: Record<string, Block[]> = {
     {
       p: 'Trabajamos de forma modular, así que no hace falta construir todo de una vez: se puede empezar con muy poco y sumar módulos cuando el negocio lo pide. Como referencia, una web simple arranca desde USD 250, y un sistema grande, con muchos módulos, integraciones y migración de datos, puede rondar los USD 25.000 a 30.000. La mayoría de los proyectos cae entre esos dos extremos, según lo que se explica abajo.',
     },
+    {
+      ul: [
+        'Web institucional o landing: desde USD 250 hasta unos USD 1.500, según la cantidad de secciones y si suma formularios o integraciones.',
+        'Automatización puntual o chatbot simple (por ejemplo, responder consultas por WhatsApp o pasar datos entre dos sistemas): entre USD 1.000 y 5.000.',
+        'Agente de IA conectado a tus sistemas, o un sistema de gestión acotado (un CRM, turnos, stock de un local): entre USD 5.000 y 15.000.',
+        'Sistema grande o plataforma con varios módulos, roles, integraciones y migración de datos: entre USD 15.000 y 30.000.',
+      ],
+    },
+    {
+      p: 'Son rangos orientativos para tener una idea antes de hablar. Además del desarrollo, conviene prever el mantenimiento y, si el proyecto usa IA, el costo por uso de los modelos. El número final sale del diagnóstico.',
+    },
     { h2: 'De qué depende el costo' },
     {
       ul: [
