@@ -95,6 +95,9 @@ const SERVICES: Route[] = [
 
 /** What each case is, in the words people search with (used in the title). */
 const CASE_TOPIC: Record<string, string> = {
+  'sodium-taller': 'software para carpinterías y aberturas',
+  'turnos-y-recetas': 'sistema de turnos para centros médicos',
+  pepper: 'CRM a medida conectado con IA',
   peitho: 'agente de IA para leads por WhatsApp',
   'peitho-estates': 'CRM inmobiliario con agente de IA',
   'sodium-retail': 'sistema de gestión con facturación ARCA',

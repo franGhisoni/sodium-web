@@ -142,3 +142,74 @@ export const DETALLE_ETERNA: DetailSection[] = [
     ],
   },
 ];
+
+export const DETALLE_TALLER: DetailSection[] = [
+  {
+    title: 'De la medida al corte',
+    lead: 'Se carga la medida una sola vez y el resto sale solo, sin planillas ni cuentas a mano.',
+    flow: [
+      ['Se mide', 'Se elige el mueble o la abertura y se cargan las medidas. El dibujo se actualiza solo.'],
+      ['Se despieza', 'El sistema calcula cada pieza, con los descuentos de la línea o del material.'],
+      ['Se optimiza', 'Placas, barras y vidrios se acomodan para gastar menos, y los sobrantes vuelven al stock.'],
+      ['Se fabrica', 'El taller recibe su hoja con dibujos y plan de corte, sin ver costos ni márgenes.'],
+    ],
+  },
+  {
+    title: 'Un mismo motor, dos oficios',
+    lead: 'El cálculo está separado de las pantallas, así que cada rubro usa sus propias reglas sobre la misma base.',
+    grid: [
+      ['Muebles', 'Módulos editables, veta, espesor de sierra y planos de corte por placa.'],
+      ['Aluminio y vidrio', 'Tipologías de aberturas, corte de barras y uso de sobrantes de vidrio.'],
+      ['Presupuesto', 'Materiales, mano de obra y margen, listo para mandar en PDF.'],
+      ['Cada uno ve lo suyo', 'Los permisos los controla el servidor: el taller no recibe precios ni datos de clientes.'],
+    ],
+    notes: ['Las imágenes muestran una demo con obras, clientes y precios de ejemplo.'],
+  },
+];
+
+export const DETALLE_TURNOS: DetailSection[] = [
+  {
+    title: 'Menos fila, menos teléfono',
+    lead: 'Pensado para que lo use cualquiera, también quien no se lleva bien con la tecnología.',
+    flow: [
+      ['Entra al link', 'El paciente elige especialidad, profesional, día y horario.'],
+      ['Pide su receta', 'O carga la medicación que necesita, con su obra social y número de afiliado.'],
+      ['El médico resuelve', 'Cada pedido le llega a su bandeja, separado por obra social.'],
+      ['Se avisa', 'Secretaría manda el aviso de "lista para retirar" con el mensaje de WhatsApp ya armado.'],
+    ],
+  },
+  {
+    title: 'El centro, ordenado',
+    lead: 'Secretaría y profesionales trabajan sobre la misma información.',
+    grid: [
+      ['Agenda del centro', 'Todos los profesionales juntos, o la vista propia de cada médico.'],
+      ['Recordatorios', 'Los turnos del día siguiente, con el mensaje listo para enviar.'],
+      ['Links con QR', 'Para el mostrador, la puerta o las redes del centro.'],
+      ['Copagos', 'Valores por obra social siempre a mano.'],
+    ],
+    notes: ['Las imágenes muestran una demo con pacientes y profesionales ficticios.'],
+  },
+];
+
+export const DETALLE_PEPPER: DetailSection[] = [
+  {
+    title: 'Lo hicimos para nosotros',
+    lead: 'Pepper nació para ordenar nuestra propia operación, y se adapta a la de otras empresas de servicios.',
+    grid: [
+      ['Ventas', 'Pipeline por etapas, con próximo paso, historial y acuerdos de cada proyecto.'],
+      ['Cobros', 'Cuotas, mantenimientos recurrentes y vencimientos, en pesos y en dólares.'],
+      ['Bóveda', 'Links, repositorios y variables de entorno cifradas por proyecto.'],
+      ['Portal de clientes', 'Cada cliente entra a ver lo suyo, con permisos por rol.'],
+    ],
+  },
+  {
+    title: 'Los agentes también lo usan',
+    lead: 'Un servidor MCP deja que la IA consulte y cargue información, siempre con límites claros.',
+    grid: [
+      ['Trabaja con contexto', 'Un agente puede buscar un cliente, leer el historial y dejar anotado lo que se habló.'],
+      ['Queda firmado', 'Todo lo que escribe la IA figura con su nombre en el historial.'],
+      ['Los secretos no se leen', 'Las variables de entorno se pueden cargar desde un agente, pero no consultar.'],
+    ],
+    notes: ['La captura muestra una versión adaptada para un equipo de ventas, con datos de prueba.'],
+  },
+];

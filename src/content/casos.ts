@@ -1,4 +1,15 @@
-import { DETALLE_ETERNA, DETALLE_FLUX, DETALLE_INSTITUTO, DETALLE_LAKSHMI, DETALLE_METRON, DETALLE_ZELLGO, DETALLE_ZURGO } from './casosDetalle';
+import {
+  DETALLE_ETERNA,
+  DETALLE_FLUX,
+  DETALLE_INSTITUTO,
+  DETALLE_LAKSHMI,
+  DETALLE_METRON,
+  DETALLE_PEPPER,
+  DETALLE_TALLER,
+  DETALLE_TURNOS,
+  DETALLE_ZELLGO,
+  DETALLE_ZURGO,
+} from './casosDetalle';
 
 /** Service pages a case is linked to (and links back from). */
 export type ServiceSlug =
@@ -40,6 +51,39 @@ export interface Case {
 }
 
 export const CASES: Case[] = [
+  {
+    id: 'sodium-taller',
+    slug: 'sodium-taller',
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida', 'automatizacion'],
+    img: '/cases/taller.webp',
+    tag: 'GESTIÓN · FABRICACIÓN A MEDIDA',
+    name: 'Sodium Taller',
+    desc: 'Sistema para carpinterías de muebles y de aluminio: de las medidas salen el dibujo, el despiece, el plan de corte que menos material desperdicia, el presupuesto y la hoja de taller.',
+    stat: 'Despiece automático · corte optimizado · hoja de taller',
+    sections: DETALLE_TALLER,
+  },
+  {
+    id: 'turnos-y-recetas',
+    slug: 'turnos-y-recetas',
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida', 'automatizacion'],
+    img: '/cases/turnos.webp',
+    tag: 'GESTIÓN · CENTROS MÉDICOS',
+    name: 'Turnos y Recetas',
+    desc: 'Sistema para centros médicos: el paciente saca turno o pide su receta desde un link, sin llamar ni instalar nada, y la secretaría y cada médico lo ven al instante en su agenda y su bandeja.',
+    stat: 'Turnos por link · bandeja de recetas · recordatorios',
+    sections: DETALLE_TURNOS,
+  },
+  {
+    id: 'pepper',
+    slug: 'pepper',
+    services: ['software-a-medida', 'sistemas-de-gestion-a-medida', 'desarrollo-ia', 'automatizacion'],
+    img: '/cases/pepper.webp',
+    tag: 'CRM · PRODUCTO PROPIO',
+    name: 'Pepper',
+    desc: 'El sistema con el que gestionamos Sodium todos los días: ventas, proyectos, cobros, mantenimientos y documentos en un solo lugar, con un servidor MCP para que los agentes de IA trabajen sobre los mismos datos.',
+    stat: 'En uso diario · conectado a agentes de IA por MCP',
+    sections: DETALLE_PEPPER,
+  },
   {
     id: 'peitho',
     slug: 'peitho',
@@ -94,7 +138,6 @@ export const CASES: Case[] = [
     name: 'Flux Marketing',
     desc: 'Análisis de inversión publicitaria multi-marca con insight IA. Series temporales con brush.',
     stat: '$29.4M USD analizados',
-    live: 'https://flux-dashboard-production.up.railway.app/marca-test',
     sections: DETALLE_FLUX,
   },
   {
