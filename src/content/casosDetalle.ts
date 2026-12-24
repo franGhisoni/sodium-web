@@ -98,6 +98,16 @@ export const DETALLE_INSTITUTO: DetailSection[] = [
 
 export const DETALLE_LAKSHMI: DetailSection[] = [
   {
+    title: 'Una marca, cuatro mundos',
+    lead: 'La misma identidad contada de cuatro maneras. Cada una se puede abrir y recorrer.',
+    films: [
+      { file: 'lakshmi-ticket', title: 'El ticket', text: 'Entra girando y queda en la mano, listo para moverlo.', href: 'https://lakshmi.sodium.ghisoni.com.ar/ticket' },
+      { file: 'lakshmi-agua', title: 'El agua', text: 'Letras doradas sobre un fondo de agua en movimiento.', href: 'https://lakshmi.sodium.ghisoni.com.ar/agua' },
+      { file: 'lakshmi-estrellas', title: 'Las estrellas', text: 'Un recorrido de partículas que termina formando a la diosa.', href: 'https://lakshmi.sodium.ghisoni.com.ar/estrellas' },
+      { file: 'lakshmi-minimal', title: 'El sitio', text: 'La versión en producción: blanco, silencio y tipografía.', href: 'https://lakshmi.sodium.ghisoni.com.ar/' },
+    ],
+  },
+  {
     title: 'Un regalo que se abre',
     lead: 'El turno deja de ser un mail de confirmación y se convierte en un objeto para tocar.',
     flow: [

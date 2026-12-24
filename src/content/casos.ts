@@ -25,6 +25,16 @@ export interface DetailSection {
   grid?: Array<[string, string]>;
   flow?: Array<[string, string]>;
   notes?: string[];
+  /** Videos cortos en loop, cada uno con su página en vivo. */
+  films?: DetailFilm[];
+}
+
+export interface DetailFilm {
+  /** Archivo en /cases, sin extensión (.mp4 y .webp). */
+  file: string;
+  title: string;
+  text: string;
+  href: string;
 }
 
 /**

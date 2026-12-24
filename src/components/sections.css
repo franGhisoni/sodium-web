@@ -419,6 +419,38 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px 32px;
 }
+.caso-films {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.caso-film {
+  display: block;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+.caso-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.caso-film strong {
+  display: block;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+.caso-film strong span { color: var(--accent); }
+.caso-film:hover strong { color: var(--accent); }
 .caso-item,
 .caso-step {
   display: flex;
@@ -501,6 +533,7 @@
 }
 @media (max-width: 760px) {
   .caso-grid,
+  .caso-films,
   .caso-copys { grid-template-columns: minmax(0, 1fr); }
   .caso-flow,
   .caso-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }

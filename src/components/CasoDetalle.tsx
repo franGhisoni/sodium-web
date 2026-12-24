@@ -1,3 +1,4 @@
+import { CasoFilm } from './CasoFilm';
 import type { DetailSection } from '../content/casos';
 
 /** Long-form case content. `level` sets the heading tag: h4 inside the home
@@ -10,6 +11,15 @@ export function CasoDetalle({ sections, level = 4 }: { sections: DetailSection[]
         <section key={s.title} className="caso-block">
           <H className="caso-title">{s.title}</H>
           <p className="caso-lead">{s.lead}</p>
+          {s.films && (
+            <ul className="caso-films">
+              {s.films.map((f) => (
+                <li key={f.file}>
+                  <CasoFilm film={f} />
+                </li>
+              ))}
+            </ul>
+          )}
           {s.grid && (
             <ul className="caso-grid">
               {s.grid.map(([title, text]) => (
