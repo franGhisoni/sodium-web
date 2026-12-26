@@ -103,7 +103,7 @@ export const CASES: Case[] = [
     name: 'Peitho',
     desc: 'Agente que atiende, califica y cierra leads por WhatsApp, Instagram y web. Integrado al CRM.',
     stat: '+187% leads calificados / mes',
-    live: 'https://peitho.ghisoni.com.ar/',
+    live: 'https://si.ser.life/',
   },
   {
     id: 'peitho-estates',
@@ -114,7 +114,7 @@ export const CASES: Case[] = [
     name: 'Peitho · Real Estate',
     desc: 'CRM inmobiliario con agente conversacional: pipeline de leads con scoring IA, agenda de visitas, siguiente mejor acción y reactivación de contactos fríos.',
     stat: 'Score IA por lead · 5 etapas de pipeline',
-    live: 'https://demo.peitho.ghisoni.com.ar/',
+    live: 'https://demo.si.ser.life/',
   },
   {
     id: 'sodium-retail',
@@ -179,7 +179,7 @@ export const CASES: Case[] = [
     name: 'Metron',
     desc: 'Plataforma de finanzas personales: tracking de gastos, presupuestos, metas, clasificación automática.',
     stat: '99.98% uptime · 18 meses',
-    live: 'https://metron.ghisoni.com.ar/',
+    live: 'https://metron.sodium.ar/',
     sections: DETALLE_METRON,
   },
   {
@@ -235,7 +235,7 @@ export const CASES: Case[] = [
     name: 'Lakshmi · Intencionate',
     desc: 'Una reserva que se siente como un objeto: el golden ticket 3D se entrega con una animación de entrada, se gira con el dedo o el mouse y se rasga por la línea perforada para confirmar el turno. Detrás, un ecosistema completo para Lakshmi Masajes: sitio React, agente conversacional con la voz de la marca, vouchers de regalo y panel de gestión por roles.',
     stat: 'Ticket 3D en tiempo real · reservas · vouchers · panel',
-    live: 'https://lakshmi.sodium.ghisoni.com.ar/ticket',
+    live: 'https://lakshmi.sodium.ar/ticket',
     featured: true,
     chips: ['WebGL / Three.js', 'Material holográfico', 'Talón con QR', 'Chat con IA', 'Panel por roles'],
     sections: DETALLE_LAKSHMI,
